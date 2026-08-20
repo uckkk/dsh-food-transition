@@ -1,0 +1,11 @@
+# dsh-food-transition · 换粮过渡
+
+## 工具
+
+- `food_transition`：换粮过渡：按参数返回明确建议。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-food-transition
+```
